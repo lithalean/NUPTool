@@ -4,6 +4,29 @@ NUPTool makes `.nup` containers. Its primary function is Switch NSP / XCI → NU
 
 Start with [Docs/NUPTOOL.md](Docs/NUPTOOL.md).
 
+## Project files
+
+| File | What |
+| --- | --- |
+| `README.md` | Public introduction: what NUPTool does, requirements, building (clone beside MetalUI), usage |
+| `LICENSE` | BSD 3-Clause |
+| `THIRD_PARTY_NOTICES.md` | Bundled components and their licenses (nup: MIT, `Tools/nup/LICENSE`; nx_extract; MetalUI) |
+| `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md` | How to contribute, conduct (Contributor Covenant 2.1), private security reports |
+| `.github/` | Issue forms (bug, feature; blank issues off) and the pull request template |
+| `.gitignore` | Keys (`keys/`, `*.keys`), `Developer/`, Xcode user state, Python caches, game files |
+| `Developer/` (git-ignored) | The Experimental Development (Xbox 360) documents; see below |
+
+## Experimental Development (Xbox 360)
+
+Xbox 360 → NUP is experimental: each approved title is its own recompiled port, built outside this repository. Its real developer documents (the port recipe, the approval checklist, each port's bring-up notes and pitfalls) are **not in the public repository**. They live in the git-ignored **`Developer/`** folder of a local checkout:
+
+| File | What |
+| --- | --- |
+| `Developer/X360.md` | Why only approved titles, the forwarder + NSO recipe, titles, approval checklist, planned app flow |
+| `Developer/PITFALLS_X360.md` | Mistakes made once in the Xbox 360 ports, and how to avoid them |
+
+Keep every Xbox 360 development document in `Developer/`, never in `Docs/`. A fresh clone has no `Developer/` folder; the public app code for this path is `Views/X360Screen.swift`.
+
 ## Docs
 
 | File | What |

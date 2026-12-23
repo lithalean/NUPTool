@@ -2,8 +2,8 @@
 keys/
 *.keys
 
-# Private notes kept out of the public repo
-Private/
+# Experimental development (Xbox 360): local-only developer documents
+Developer/
 
 # macOS / Xcode
 .DS_Store

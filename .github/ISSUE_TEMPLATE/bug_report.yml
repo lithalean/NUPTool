@@ -1,0 +1,33 @@
+name: Bug report
+description: Something in NUPTool doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste or attach `prod.keys`, `title.keys`, key values or game files.** Check logs for key values before pasting them.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The relevant part of the job log (the page's Copy button). Remove any key values.
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: macOS version, Mac model (Apple silicon or Intel), NUPTool commit, Python version
+    validations:
+      required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: Page
+      options: [Switch → NUP, Xbox 360 → NUP, Setup, Other]
