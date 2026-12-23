@@ -1,0 +1,25 @@
+# Console keys: the player's own, never committed (Docs/NUPTOOL.md › Rules)
+keys/
+*.keys
+
+# Private notes kept out of the public repo
+Private/
+
+# macOS / Xcode
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+Products/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Game data and outputs
+*.nsp
+*.xci
+*.nup
